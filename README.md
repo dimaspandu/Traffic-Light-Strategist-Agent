@@ -97,6 +97,9 @@ This produces a dynamic green light duration based on current vehicle count.
 ## Screenshot
 
 ![Fuzzy Traffic Intersection Simulation](screenshot.png)
+![Average Delay](experiment/results/avg-delay.png)
+![Average Queue](experiment/results/avg-queue.png)
+![Vehicle Passed](experiment/results/vehicle-passed.png)
 
 ## Getting Started
 
