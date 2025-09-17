@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.canvas-container {
+  position: relative;
+  width: 600px;
+  margin: 0 auto;
+}
+
+canvas {
+  border: 1px solid #aaa;
+  margin-top: 20px;
+  position: relative;
+  z-index: 0;
+  background: #e0e0e0;
+}
+
+.control-group {
+  position: absolute;
+  width: 80px;
+  text-align: center;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.input-label {
+  font-size: 12px;
+  color: #333;
+}
+
+input[type="number"] {
+  width: 60px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.control-group.north {
+  top: 0px;
+  left: 260px;
+}
+
+.control-group.east {
+  top: 170px;
+  left: 540px;
+}
+
+.control-group.south {
+  top: 500px;
+  left: 260px;
+}
+
+.control-group.west {
+  top: 170px;
+  left: 10px;
+}
+
+.countdown {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #444;
+}
+
+.quiet-status {
+  margin: 10px auto 32px;
+  font-size: 14px;
+  color: #555;
+  width: fit-content;
+}
+
+.quiet-status--active {
+  background-color: rgb(233, 85, 0);
+  color: #fff;
+}

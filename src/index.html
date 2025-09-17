@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fuzzy Traffic Intersection</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <h1>Fuzzy Traffic Intersection Simulation</h1>
+
+  <div class="canvas-container">
+    <canvas id="trafficCanvas" width="600" height="550"></canvas>
+
+    <div class="control-group north">
+      <label for="northInput">North</label><br>
+      <input type="number" id="northInput" min="0" max="100" value="10">
+      <div class="input-label">vehicles</div>
+    </div>
+
+    <div class="control-group east">
+      <label for="eastInput">East</label><br>
+      <input type="number" id="eastInput" min="0" max="100" value="10">
+      <div class="input-label">vehicles</div>
+    </div>
+
+    <div class="control-group south">
+      <label for="southInput">South</label><br>
+      <input type="number" id="southInput" min="0" max="100" value="10">
+      <div class="input-label">vehicles</div>
+    </div>
+
+    <div class="control-group west">
+      <label for="westInput">West</label><br>
+      <input type="number" id="westInput" min="0" max="100" value="10">
+      <div class="input-label">vehicles</div>
+    </div>
+  </div>
+
+  <div id="countdownDisplay" class="countdown">Green Light Remaining: -- s</div>
+  <div id="quietDisplay" class="quiet-status">Quiet: None</div>
+
+  <script type="module" src="./index.js"></script>
+</body>
+</html>
